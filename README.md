@@ -14,9 +14,15 @@ I'm Nefi Zaldaña, a student at Brigham Young University-Idaho interested in Sof
 - Proficient in: Python, JavaScript, TypeScript, C#, SQL Databases, Mongo DB, CSS and more...
 - Skills: I am good working with Web Development and Design.
 
+- Projects and Works examples:
+- <https://github.com/nessnetzld/nextjs-dashboard>
+- <https://github.com/nessnetzld/cse-341-project1>
+- <https://github.com/nessnetzld/nextjs-dashboard>
+- <https://github.com/nessnetzld/module1>
+
 ## Let's Connect!
 
-- Here is my [LinkedIn](Your LinkedIn Profile Link) profile
+- Here is my [www.linkedin.com/in/nefi-zaldana-477a38256](Your LinkedIn Profile Link) profile
 
 Feel free to explore my repositories and don't hesitate to reach out. Happy coding! 🚀
 <!--
